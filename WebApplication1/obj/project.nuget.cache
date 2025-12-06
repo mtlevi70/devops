@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "HOXFZ3el4fs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hegyi\\source\\repos\\mtlevi70\\devops\\WebApplication1\\WebApplication1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hegyi\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}
